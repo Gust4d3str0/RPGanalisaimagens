@@ -1,0 +1,97 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detector de Itens Fantásticos</title>
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <div class="badge">API + CNN + Django REST</div>
+            <h1>Detector de Itens Fantásticos</h1>
+            <p>
+                Envie uma imagem e a IA tenta reconhecer se ela é uma espada, escudo,
+                arco, poção, grimório, cajado, elmo, baú, castelo ou dragão.
+            </p>
+        </section>
+
+        <section class="card">
+            <div id="drop-area" class="drop-area">
+                <input id="image-input" type="file" accept="image/*" hidden>
+
+                <div id="empty-state" class="empty-state">
+                    <div class="upload-icon">🖼️</div>
+                    <h2>Jogue sua imagem aqui</h2>
+                    <p>ou clique para escolher um arquivo</p>
+                </div>
+
+                <img id="preview" class="preview hidden" alt="Prévia da imagem enviada">
+            </div>
+
+            <div class="actions">
+                <button id="choose-button" type="button">Escolher imagem</button>
+                <button id="send-button" type="button" disabled>Reconhecer</button>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <span class="spinner"></span>
+                Analisando imagem...
+            </div>
+
+            <div id="result" class="result hidden"></div>
+
+            <div id="feedback-box" class="feedback-box hidden">
+                <h2>Feedback para melhorar o modelo</h2>
+                <p>O modelo acertou a imagem?</p>
+
+                <div class="feedback-actions">
+                    <button id="correct-button" type="button" class="success-button">✅ Acertou</button>
+                    <button id="wrong-button" type="button" class="danger-button">❌ Errou</button>
+                </div>
+
+                <div id="correction-area" class="correction-area hidden">
+                    <label for="correct-class">Se errou, qual era a classe correta?</label>
+                    <select id="correct-class">
+                        <option value="">Selecione...</option>
+                        <option value="espada">⚔️ espada</option>
+                        <option value="escudo">🛡️ escudo</option>
+                        <option value="arco">🏹 arco</option>
+                        <option value="pocao">🧪 poção</option>
+                        <option value="grimorio">📖 grimório</option>
+                        <option value="cajado">🪄 cajado</option>
+                        <option value="elmo">🪖 elmo</option>
+                        <option value="bau">🧰 baú</option>
+                        <option value="castelo">🏰 castelo</option>
+                        <option value="dragao">🐉 dragão</option>
+                    </select>
+
+                    <button id="save-correction-button" type="button">Salvar correção</button>
+                </div>
+
+                <p id="feedback-message" class="feedback-message hidden"></p>
+            </div>
+        </section>
+
+        <section class="classes-card">
+            <h2>Classes do modelo</h2>
+            <div class="classes-grid">
+                <span>⚔️ espada</span>
+                <span>🛡️ escudo</span>
+                <span>🏹 arco</span>
+                <span>🧪 poção</span>
+                <span>📖 grimório</span>
+                <span>🪄 cajado</span>
+                <span>🪖 elmo</span>
+                <span>🧰 baú</span>
+                <span>🏰 castelo</span>
+                <span>🐉 dragão</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="{% static 'js/home.js' %}"></script>
+</body>
+</html>

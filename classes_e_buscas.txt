@@ -1,0 +1,73 @@
+Tema: Classificador de Imagens de Fantasia/RPG
+
+Classes:
+1. espada
+2. escudo
+3. arco
+4. pocao
+5. grimorio
+6. cajado
+7. elmo
+8. bau
+9. castelo
+10. dragao
+
+Sugestões de busca para imagens:
+
+espada:
+- espada medieval
+- espada fantasia
+- medieval sword isolated
+
+escudo:
+- escudo medieval
+- escudo fantasia
+- medieval shield isolated
+
+arco:
+- arco medieval
+- arco e flecha
+- fantasy bow isolated
+
+pocao:
+- poção mágica
+- magic potion bottle
+- fantasy potion
+
+grimorio:
+- grimório mágico
+- livro mágico fantasia
+- spellbook fantasy
+
+cajado:
+- cajado mágico
+- magic staff fantasy
+- wizard staff
+
+elmo:
+- elmo medieval
+- capacete medieval
+- medieval helmet
+
+bau:
+- baú do tesouro
+- treasure chest
+- fantasy chest
+
+castelo:
+- castelo medieval
+- medieval castle
+- fantasy castle
+
+dragao:
+- dragão fantasia
+- fantasy dragon
+- dragon illustration
+
+Dica:
+Para o modelo aprender melhor, tente pegar imagens variadas:
+- fundos diferentes
+- ângulos diferentes
+- cores diferentes
+- imagens sem marca d'água
+- evitar imagens repetidas

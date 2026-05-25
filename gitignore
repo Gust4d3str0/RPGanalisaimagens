@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Arquivos locais
+.env
+.env.*
+!.env.example
+
+# IDEs / editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Modelos treinados
+modelos/*.h5
+modelos/*.keras
+modelos/*.tflite
+modelos/*.pb
+
+# Datasets e imagens grandes
+dataset/train/*
+dataset/validation/*
+!dataset/train/.gitkeep
+!dataset/validation/.gitkeep
+!dataset/train/*/.gitkeep
+!dataset/validation/*/.gitkeep
+
+# Feedback gerado pela interface
+feedback/*
+!feedback/.gitkeep
+
+# TensorFlow / logs de treino
+logs/
+runs/
+tensorboard/

@@ -1,0 +1,7 @@
+Coloque aqui o arquivo treinado:
+
+modelo_fantasia.h5
+
+Você pode gerar esse arquivo rodando:
+
+python scripts/treinar_modelo.py
